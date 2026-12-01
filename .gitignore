@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.venv/
+node_modules/
+src/motulator-0.9.0.tar.gz
+hardware/DengFOC-V3P/
